@@ -1,0 +1,274 @@
+{
+  "version": 2,
+  "architecture": {
+    "framework": "Expo (React Native)",
+    "sdkVersion": "~57.0.28",
+    "navigation": "tabs",
+    "styling": "NativeWind (Tailwind CSS)",
+    "stateManagement": "Zustand + React Query"
+  },
+  "files": {
+    "app.json": {
+      "description": "json file",
+      "hash": "2486baa17faa56af60d5dfa38ad00a157a316515",
+      "describedHash": "2486baa17faa56af60d5dfa38ad00a157a316515",
+      "analyzedHash": "2486baa17faa56af60d5dfa38ad00a157a316515",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.858Z"
+    },
+    "assets/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.859Z"
+    },
+    "assets/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.859Z"
+    },
+    "assets/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.860Z"
+    },
+    "assets/images/adaptive-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.860Z"
+    },
+    "assets/images/favicon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.860Z"
+    },
+    "assets/images/icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.861Z"
+    },
+    "assets/images/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.861Z"
+    },
+    "assets/splash-icon.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.861Z"
+    },
+    "assets/splash.png": {
+      "description": "png file",
+      "hash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "describedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "analyzedHash": "4a5eb7171b58e08a6881721e3b43d5a44419a2be",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.862Z"
+    },
+    "expo-env.d.ts": {
+      "description": "Auto-generated Expo TypeScript reference declarations; should not be edited and is typically git-ignored.",
+      "hash": "44389058fca37955b4598f0ea72a30f81a65b866",
+      "describedHash": "44389058fca37955b4598f0ea72a30f81a65b866",
+      "analyzedHash": "44389058fca37955b4598f0ea72a30f81a65b866",
+      "source": "llm",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:57.967Z"
+    },
+    "package.json": {
+      "description": "json file",
+      "hash": "07cd1431c61b19d45a3a3ce6d3e198fb77811e3a",
+      "describedHash": "07cd1431c61b19d45a3a3ce6d3e198fb77811e3a",
+      "analyzedHash": "07cd1431c61b19d45a3a3ce6d3e198fb77811e3a",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.875Z"
+    },
+    "tsconfig.json": {
+      "description": "json file",
+      "hash": "85f08694cba4a82b32a89b8994162cfbad99f1cf",
+      "describedHash": "85f08694cba4a82b32a89b8994162cfbad99f1cf",
+      "analyzedHash": "85f08694cba4a82b32a89b8994162cfbad99f1cf",
+      "source": "static",
+      "exports": [],
+      "imports": [],
+      "tables": [],
+      "labels": [],
+      "route": null,
+      "updatedAt": "2026-12-12T23:00:56.876Z"
+    }
+  },
+  "decisions": [],
+  "knownIssues": [],
+  "designTokens": {
+    "theme": "Soft Clinical Mint",
+    "style": "soft-clinical-mint",
+    "mood": "gentle, reassuring, airy, wellness",
+    "colors": {
+      "primary": "teal-400",
+      "secondary": "teal-50",
+      "accent": "orange-300",
+      "background": "white",
+      "primaryHex": "#2dd4bf",
+      "secondaryHex": "#f0fdfa",
+      "accentHex": "#fdba74",
+      "backgroundHex": "#ffffff",
+      "textHex": "#1f2937",
+      "accentUsage": "one-accent",
+      "tileColors": []
+    },
+    "gradients": [
+      "#5eead4",
+      "#2dd4bf"
+    ],
+    "archetypeId": "soft-clinical-mint",
+    "family": "care",
+    "canvasMode": "light",
+    "secondaryScreens": {
+      "detail": "Treatment / service detail: a soft tinted header block with a large icon, a white sheet with a price row, bullet benefits, and a mint primary pill; a calendar grid for booking.",
+      "list": "Lists are white rounded-3xl rows with a soft tinted icon circle, title, one-line description and a right-aligned price or time.",
+      "form": "Forms are airy: one input per row with hairline borders, mint focus ring, toggle rows for preferences, mint pill CTA.",
+      "onboarding": "White canvas, one soft mint blob with a large icon, light two-line headline, mint primary pill."
+    },
+    "skeleton": [
+      "header-greeting-bell",
+      "search-pill",
+      "next-appointment-card-tinted",
+      "quick-actions-row",
+      "score-card-with-ring",
+      "docked-tabs"
+    ],
+    "header": "greeting-avatar",
+    "hero": "none",
+    "navigation": {
+      "style": "docked-tabs",
+      "tabCount": 4,
+      "centerAction": null,
+      "labels": true
+    },
+    "surface": {
+      "canvas": "white",
+      "canvasHex": "#ffffff",
+      "card": "bg-white rounded-3xl border border-gray-100",
+      "cardHex": "#ffffff",
+      "radius": 24,
+      "shadow": "shadow-sm",
+      "border": "hairline gray-100",
+      "blur": false
+    },
+    "typography": {
+      "display": "text-2xl font-semibold",
+      "heading": "text-base font-semibold",
+      "body": "text-sm text-gray-500",
+      "label": "text-xs text-gray-400",
+      "fontStrategy": "system",
+      "notes": "Everything is light and small except one tinted appointment card. Generous vertical whitespace."
+    },
+    "imagery": "icon-only",
+    "avoid": [
+      "No saturated or dark colours; mint + white + soft peach only.",
+      "No stacked uppercase hero headline.",
+      "No photo hero; imagery is a single soft product photo at most."
+    ]
+  },
+  "dependencies": {},
+  "conversationLog": [
+    {
+      "summary": "Initial generation: project-e2d45e11 — create an saas app for beauty center in algeria, so costumer can pick a date for center services, an",
+      "timestamp": "2026-12-12T23:00:56.827Z"
+    }
+  ],
+  "turns": [],
+  "preferences": [],
+  "pendingClarification": null,
+  "clarifications": [],
+  "pendingModules": [],
+  "metadata": {
+    "createdAt": "2026-12-12T23:00:56.827Z",
+    "lastUpdated": "2026-12-12T23:00:57.971Z",
+    "projectName": "project-e2d45e11",
+    "platform": "react-native",
+    "originalPrompt": "create an saas app for beauty center in algeria, so costumer can pick a date for center services, and the center owner manage this dates and thier services ",
+    "generationSummary": "## project-e2d45e11 - Production React Native App\n\n**App Type**: services\n**Tech Stack**: Expo SDK ~57.0.28, React Native 0.86.3\n\n### Implemented Screens\nNo screen files were generated. Only project configuration files were produced, so the planned booking and management screens (customer service browsing, date and time selection, booking confirmation, owner dashboard, service management, appointment management) still need to be built.\n\n### Key Files & Responsibilities\n- `package.json`: Declares project dependencies, scripts, and the Expo SDK ~57.0.28 / React Native 0.86.3 versions.\n- `app.json`: Expo app configuration (app name, slug, icons, splash, platform settings).\n- `tsconfig.json`: TypeScript compiler configuration for the Expo project.\n- `expo-env.d.ts`: Expo-generated TypeScript environment type declarations.\n\n### Design Tokens Applied\n- Theme: Soft Clinical Mint\n- Colors, typography, spacing, and radius: not yet applied in code, because no theme or style files were generated. The planned direction is a mint-green primary palette with clean white surfaces, readable sans-serif typography, a consistent spacing scale, and softly rounded corners.\n\n### Important Patterns & Conventions\n- State management, navigation, styling, and data flow are not yet implemented.\n- The project is configured for TypeScript.\n- The intended structure is role-based flows (customer and center owner), with navigation, a shared theme module, and a data layer for services and appointments.\n\n### Implemented Features\n- Project scaffolding and configuration only.\n- User-facing features are not yet implemented. The intended features are:\n  - Customers pick a date and time for beauty center services.\n  - Owners manage bookings and their service catalog.\n  - The app is localized for Algeria (DZD pricing, French/Arabic language support).\n\n### How to Run\n```bash\ncd project-e2d45e11\nnpm install\nnpx expo start\n```"
+  }
+}
